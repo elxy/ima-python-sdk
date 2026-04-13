@@ -2,7 +2,7 @@
 
 非官方的 IMA OpenAPI Python SDK，提供知识库和笔记管理功能。
 
-> 本项目参考 [ima-skills](https://clawhub.ai/iampennyli/ima-skills) 中的 API 文档和脚本实现，与 IMA 官方无关。
+> 本项目参考 [ima-skills](https://app-dl.ima.qq.com/skills/ima-skills-1.1.2.zip) 中的 API 文档和脚本实现，与 IMA 官方无关。
 
 ## 安装
 
